@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-11-28T15:12:55.765Z",
+  "fetchedAt": "2026-11-28T23:27:03.255Z",
   "comics": [
+    {
+      "slug": "mustache",
+      "title": "Mustache",
+      "img": "https://www.smbc-comics.com/comics/1795732598-20261128.webp",
+      "alt": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
+      "date": "2026-11-28",
+      "link": "https://www.smbc-comics.com/comic/mustache"
+    },
     {
       "slug": "breed",
       "title": "Breed",
@@ -156,14 +164,6 @@
       "alt": "Okay, you didn't learn but you achieved the fifth derivative of learning!",
       "date": "2026-11-09",
       "link": "https://www.smbc-comics.com/comic/learn-3"
-    },
-    {
-      "slug": "friendship-2",
-      "title": "Friendship",
-      "img": "https://www.smbc-comics.com/comics/1794016163-20261108.png",
-      "alt": "Later it turns out to be a gay bar, and things go better than expected.",
-      "date": "2026-11-08",
-      "link": "https://www.smbc-comics.com/comic/friendship-2"
     }
   ]
 }
