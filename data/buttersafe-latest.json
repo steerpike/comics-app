@@ -3,8 +3,24 @@
   "name": "Buttersafe",
   "url": "https://www.buttersafe.com",
   "attribution": "Buttersafe by Alex Culang and Raynato Castro",
-  "fetchedAt": "2026-11-29T15:15:24.038Z",
+  "fetchedAt": "2026-11-29T23:47:27.103Z",
   "comics": [
+    {
+      "slug": "2026-11-26-turkey-and-friends",
+      "title": "Turkey and Friends",
+      "img": "http://www.buttersafe.com/comics/rss/2026-11-26-TurkeyAndFriendsRSS.jpg",
+      "alt": "Turkey and Friends",
+      "date": "2026-11-26",
+      "link": "http://www.buttersafe.com/2026/11/26/turkey-and-friends/"
+    },
+    {
+      "slug": "2026-11-19-sleeping-alone",
+      "title": "Sleeping Alone",
+      "img": "http://www.buttersafe.com/comics/rss/2026-11-19-SleepingAloneRSS.jpg",
+      "alt": "Sleeping Alone",
+      "date": "2026-11-19",
+      "link": "http://www.buttersafe.com/2026/11/19/sleeping-alone/"
+    },
     {
       "slug": "2026-11-12-flying-wives-comics",
       "title": "Flying Wives Comics",
@@ -148,22 +164,6 @@
       "alt": "The Suns Judgment",
       "date": "2026-07-16",
       "link": "http://www.buttersafe.com/2026/07/16/the-suns-judgment/"
-    },
-    {
-      "slug": "2026-07-09-the-mermaids-wish",
-      "title": "The Mermaid’s Wish",
-      "img": "http://www.buttersafe.com/comics/rss/2026-07-09-TheMermaidsWishRSS.jpg",
-      "alt": "The Mermaid’s Wish",
-      "date": "2026-07-09",
-      "link": "http://www.buttersafe.com/2026/07/09/the-mermaids-wish/"
-    },
-    {
-      "slug": "2026-07-02-from-the-ashes",
-      "title": "From The Ashes",
-      "img": "http://www.buttersafe.com/comics/rss/2026-07-02-FromTheAshesRSS.jpg",
-      "alt": "From The Ashes",
-      "date": "2026-07-02",
-      "link": "http://www.buttersafe.com/2026/07/02/from-the-ashes/"
     }
   ]
 }
