@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 117,
-  "highestNum": 4547,
-  "fetchedAt": "2026-11-27T16:19:14.714Z",
+  "total": 118,
+  "highestNum": 4548,
+  "fetchedAt": "2026-11-30T18:39:33.901Z",
   "comics": [
     {
       "num": 4431,
@@ -939,6 +939,14 @@
       "alt": "...Sherlock has short temper and a long memory, Utahraptor.",
       "date": "2026-11-27",
       "link": "http://www.qwantz.com/index.php?comic=4547"
+    },
+    {
+      "num": 4548,
+      "title": "cyber-t-rex",
+      "img": "http://www.qwantz.com/comics/comic2-5246.png",
+      "alt": "not ",
+      "date": "2026-11-30",
+      "link": "http://www.qwantz.com/index.php?comic=4548"
     }
   ]
 }

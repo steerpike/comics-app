@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3330,
-  "fetchedAt": "2026-11-29T23:47:22.082Z",
+  "latestNum": 3331,
+  "fetchedAt": "2026-11-30T18:39:33.499Z",
   "comics": [
+    {
+      "num": 3331,
+      "title": "Home Advice",
+      "img": "https://imgs.xkcd.com/comics/home_advice.png",
+      "alt": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'",
+      "date": "2026-11-30"
+    },
     {
       "num": 3330,
       "title": "Tiny Squirrels",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/momentum_demonstration.png",
       "alt": "\"I'm doing really well on the Hertzsprung-Russell academic diagram, which has spectral class on one axis and Rate My Professors rating on the other.\"",
       "date": "2026-10-16"
-    },
-    {
-      "num": 3311,
-      "title": "Planet Database",
-      "img": "https://imgs.xkcd.com/comics/planet_database.png",
-      "alt": "Atmospheric transmission spectroscopy has revealed that the sunsets from the observatory are really pretty.",
-      "date": "2026-10-14"
     }
   ]
 }

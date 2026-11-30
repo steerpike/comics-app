@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-11-29T23:47:22.411Z",
+  "fetchedAt": "2026-11-30T18:39:33.900Z",
   "comics": [
+    {
+      "num": 4548,
+      "title": "cyber-t-rex",
+      "img": "http://www.qwantz.com/comics/comic2-5246.png",
+      "alt": "not ",
+      "date": "2026-11-30",
+      "link": "http://www.qwantz.com/index.php?comic=4548"
+    },
     {
       "num": 4547,
       "title": "Sherlock Holmes and the Case of the Mysterious Prints",
@@ -76,14 +84,6 @@
       "alt": "went back and forth on the capitalization of those Us in panel 2.  went back and forth a TON",
       "date": "2026-11-04",
       "link": "http://www.qwantz.com/index.php?comic=4539"
-    },
-    {
-      "num": 4538,
-      "title": "NEXT: sherlock batman meets sherlock, batman",
-      "img": "http://www.qwantz.com/comics/comic2-5236.png",
-      "alt": "he gets around on a tricked-out horse he calls ",
-      "date": "2026-11-02",
-      "link": "http://www.qwantz.com/index.php?comic=4538"
     }
   ]
 }

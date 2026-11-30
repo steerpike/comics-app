@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-11-29T23:47:23.538Z",
+  "fetchedAt": "2026-11-30T18:39:34.151Z",
   "comics": [
+    {
+      "slug": "nose-elf",
+      "title": "Nose Elf",
+      "img": "https://www.smbc-comics.com/comics/1795996737-noseelf_ad.png",
+      "alt": "What did you think we were crazy? No self? Jesus.",
+      "date": "2026-11-30",
+      "link": "https://www.smbc-comics.com/comic/nose-elf"
+    },
     {
       "slug": "pray-3",
       "title": "Pray",
@@ -156,14 +164,6 @@
       "alt": "She just sits at the computer pressing compile, and it keeps saying sorry.",
       "date": "2026-11-11",
       "link": "https://www.smbc-comics.com/comic/please"
-    },
-    {
-      "slug": "mega",
-      "title": "Mega",
-      "img": "https://www.smbc-comics.com/comics/1794186829-20261110.png",
-      "alt": "There could've been 400 kinds of avocado you maniacs!",
-      "date": "2026-11-10",
-      "link": "https://www.smbc-comics.com/comic/mega"
     }
   ]
 }
