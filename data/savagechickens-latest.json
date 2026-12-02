@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-11-30T18:39:35.943Z",
+  "fetchedAt": "2026-12-02T01:34:00.637Z",
   "comics": [
+    {
+      "slug": "too-early",
+      "title": "Too Early",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickentooearly.jpg",
+      "alt": "Too Early",
+      "date": "2026-12-01",
+      "link": "https://www.savagechickens.com/2026/12/too-early.html"
+    },
     {
       "slug": "first-date-questions",
       "title": "First Date Questions",
@@ -76,14 +84,6 @@
       "alt": "Magical",
       "date": "2026-11-18",
       "link": "https://www.savagechickens.com/2026/11/magical.html"
-    },
-    {
-      "slug": "pathetic-fallacy",
-      "title": "Pathetic Fallacy",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenpatheticfallacy.jpg",
-      "alt": "Pathetic Fallacy",
-      "date": "2026-11-17",
-      "link": "https://www.savagechickens.com/2026/11/pathetic-fallacy.html"
     }
   ]
 }

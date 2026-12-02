@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-11-30T18:39:34.151Z",
+  "fetchedAt": "2026-12-02T01:33:58.963Z",
   "comics": [
+    {
+      "slug": "kill-2",
+      "title": "Kill",
+      "img": "https://www.smbc-comics.com/comics/1796083095-20261201.webp",
+      "alt": "I wonder if any traders have this on their graves.",
+      "date": "2026-12-01",
+      "link": "https://www.smbc-comics.com/comic/kill-2"
+    },
     {
       "slug": "nose-elf",
       "title": "Nose Elf",
@@ -156,14 +164,6 @@
       "alt": "This is what they mean, right? All those substacks where someone says History tells us?",
       "date": "2026-11-12",
       "link": "https://www.smbc-comics.com/comic/history-6"
-    },
-    {
-      "slug": "please",
-      "title": "Please",
-      "img": "https://www.smbc-comics.com/comics/1794359640-20261111.png",
-      "alt": "She just sits at the computer pressing compile, and it keeps saying sorry.",
-      "date": "2026-11-11",
-      "link": "https://www.smbc-comics.com/comic/please"
     }
   ]
 }
