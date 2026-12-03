@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-02T01:33:58.851Z",
+  "fetchedAt": "2026-12-03T06:32:05.604Z",
   "comics": [
+    {
+      "num": 4549,
+      "title": "it was a dark and stormy comic",
+      "img": "http://www.qwantz.com/comics/comic2-5247.png",
+      "alt": "i didn't want to reveal this quite so early, but the moon is an allegory... for a different moon",
+      "date": "2026-12-02",
+      "link": "http://www.qwantz.com/index.php?comic=4549"
+    },
     {
       "num": 4548,
       "title": "cyber-t-rex",
@@ -76,14 +84,6 @@
       "alt": "my other comic idea is called KINGDOM COME-ON, and it's about a guy saying ",
       "date": "2026-11-09",
       "link": "http://www.qwantz.com/index.php?comic=4540"
-    },
-    {
-      "num": 4539,
-      "title": "i think to fit this nicely into canon, i must add a \"twenty-three years earlier:\" caption to the first panel and make it a prequel, a \"comic zero\" if you will",
-      "img": "http://www.qwantz.com/comics/comic2-5237.png",
-      "alt": "went back and forth on the capitalization of those Us in panel 2.  went back and forth a TON",
-      "date": "2026-11-04",
-      "link": "http://www.qwantz.com/index.php?comic=4539"
     }
   ]
 }

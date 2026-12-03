@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3331,
-  "fetchedAt": "2026-12-02T01:33:58.478Z",
+  "latestNum": 3332,
+  "fetchedAt": "2026-12-03T06:32:05.242Z",
   "comics": [
+    {
+      "num": 3332,
+      "title": "Dark Water",
+      "img": "https://imgs.xkcd.com/comics/dark_water.png",
+      "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
+      "date": "2026-12-02"
+    },
     {
       "num": 3331,
       "title": "Home Advice",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/fusion_device.png",
       "alt": "I don't see why people have trouble doing this at room temperature. Using hot rivets would honestly have been MORE work.",
       "date": "2026-10-19"
-    },
-    {
-      "num": 3312,
-      "title": "Momentum Demonstration",
-      "img": "https://imgs.xkcd.com/comics/momentum_demonstration.png",
-      "alt": "\"I'm doing really well on the Hertzsprung-Russell academic diagram, which has spectral class on one axis and Rate My Professors rating on the other.\"",
-      "date": "2026-10-16"
     }
   ]
 }

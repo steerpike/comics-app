@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-02T01:34:00.637Z",
+  "fetchedAt": "2026-12-03T06:32:07.726Z",
   "comics": [
+    {
+      "slug": "a-i-is-the-future",
+      "title": "A.I. Is The Future",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenaiisthefuture.jpg",
+      "alt": "A.I. Is The Future",
+      "date": "2026-12-02",
+      "link": "https://www.savagechickens.com/2026/12/a-i-is-the-future.html"
+    },
     {
       "slug": "too-early",
       "title": "Too Early",
@@ -76,14 +84,6 @@
       "alt": "Mysteries of the Unknown",
       "date": "2026-11-19",
       "link": "https://www.savagechickens.com/2026/11/mysteries-of-the-unknown.html"
-    },
-    {
-      "slug": "magical",
-      "title": "Magical",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenmagical.jpg",
-      "alt": "Magical",
-      "date": "2026-11-18",
-      "link": "https://www.savagechickens.com/2026/11/magical.html"
     }
   ]
 }

@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-02T01:33:58.963Z",
+  "fetchedAt": "2026-12-03T06:32:06.075Z",
   "comics": [
+    {
+      "slug": "hem",
+      "title": "Hem",
+      "img": "https://www.smbc-comics.com/comics/1796083134-20261202.webp",
+      "alt": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
+      "date": "2026-12-02",
+      "link": "https://www.smbc-comics.com/comic/hem"
+    },
     {
       "slug": "kill-2",
       "title": "Kill",
@@ -156,14 +164,6 @@
       "alt": "It's okay because the ai is about to be decommissioned for a slightly better model.",
       "date": "2026-11-13",
       "link": "https://www.smbc-comics.com/comic/ai-18"
-    },
-    {
-      "slug": "history-6",
-      "title": "History",
-      "img": "https://www.smbc-comics.com/comics/1794451776-20261112.png",
-      "alt": "This is what they mean, right? All those substacks where someone says History tells us?",
-      "date": "2026-11-12",
-      "link": "https://www.smbc-comics.com/comic/history-6"
     }
   ]
 }
