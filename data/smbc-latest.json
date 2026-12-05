@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-05T15:19:26.957Z",
+  "fetchedAt": "2026-12-05T23:53:51.582Z",
   "comics": [
+    {
+      "slug": "fate",
+      "title": "Fate",
+      "img": "https://www.smbc-comics.com/comics/1796427610-20261205.webp",
+      "alt": "Later when he returns to slaughter he's way more chill about it.",
+      "date": "2026-12-05",
+      "link": "https://www.smbc-comics.com/comic/fate"
+    },
     {
       "slug": "mona",
       "title": "Mona",
@@ -156,14 +164,6 @@
       "alt": "I heard you like nice jokes about cats?",
       "date": "2026-11-16",
       "link": "https://www.smbc-comics.com/comic/cats-2"
-    },
-    {
-      "slug": "valhalla",
-      "title": "Valhalla",
-      "img": "https://www.smbc-comics.com/comics/1794620584-20261115.png",
-      "alt": "Later that guy gets ruined by a 13 year old whose mom works at Anthropic.",
-      "date": "2026-11-15",
-      "link": "https://www.smbc-comics.com/comic/valhalla"
     }
   ]
 }
