@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 119,
-  "highestNum": 4549,
-  "fetchedAt": "2026-12-03T06:32:05.605Z",
+  "total": 120,
+  "highestNum": 4550,
+  "fetchedAt": "2026-12-05T00:43:43.753Z",
   "comics": [
     {
       "num": 4431,
@@ -955,6 +955,14 @@
       "alt": "i didn't want to reveal this quite so early, but the moon is an allegory... for a different moon",
       "date": "2026-12-02",
       "link": "http://www.qwantz.com/index.php?comic=4549"
+    },
+    {
+      "num": 4550,
+      "title": "fruitlessly but never hopelessly: the t-rex story.  also the guy in the park with an easel story",
+      "img": "http://www.qwantz.com/comics/comic2-5248.png",
+      "alt": "i know my face is an endlessly fascinating subject that anyone could spend decades in study of and count themselves lucky, OBVIOUSLY I DO, but come on.  i got places to be",
+      "date": "2026-12-04",
+      "link": "http://www.qwantz.com/index.php?comic=4550"
     }
   ]
 }

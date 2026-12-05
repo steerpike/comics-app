@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3332,
-  "fetchedAt": "2026-12-04T09:31:49.921Z",
+  "latestNum": 3333,
+  "fetchedAt": "2026-12-05T00:43:43.559Z",
   "comics": [
+    {
+      "num": 3333,
+      "title": "Canal Construction",
+      "img": "https://imgs.xkcd.com/comics/canal_construction.png",
+      "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+      "date": "2026-12-04"
+    },
     {
       "num": 3332,
       "title": "Dark Water",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/vulnerability.png",
       "alt": "Other numbers are largely unaffected, but anyone using '4' for their certificate key is urged to upgrade to '5'.",
       "date": "2026-10-21"
-    },
-    {
-      "num": 3313,
-      "title": "Fusion Device",
-      "img": "https://imgs.xkcd.com/comics/fusion_device.png",
-      "alt": "I don't see why people have trouble doing this at room temperature. Using hot rivets would honestly have been MORE work.",
-      "date": "2026-10-19"
     }
   ]
 }

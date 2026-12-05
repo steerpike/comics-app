@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-04T09:31:50.262Z",
+  "fetchedAt": "2026-12-05T00:43:43.752Z",
   "comics": [
+    {
+      "num": 4550,
+      "title": "fruitlessly but never hopelessly: the t-rex story.  also the guy in the park with an easel story",
+      "img": "http://www.qwantz.com/comics/comic2-5248.png",
+      "alt": "i know my face is an endlessly fascinating subject that anyone could spend decades in study of and count themselves lucky, OBVIOUSLY I DO, but come on.  i got places to be",
+      "date": "2026-12-04",
+      "link": "http://www.qwantz.com/index.php?comic=4550"
+    },
     {
       "num": 4549,
       "title": "it was a dark and stormy comic",
@@ -76,14 +84,6 @@
       "alt": "why didn't you just SAY so",
       "date": "2026-11-11",
       "link": "http://www.qwantz.com/index.php?comic=4541"
-    },
-    {
-      "num": 4540,
-      "title": "you can't argue that Watchmen 2 has something to say, you can only argue whether or not you are willing to hear it",
-      "img": "http://www.qwantz.com/comics/comic2-5238.png",
-      "alt": "my other comic idea is called KINGDOM COME-ON, and it's about a guy saying ",
-      "date": "2026-11-09",
-      "link": "http://www.qwantz.com/index.php?comic=4540"
     }
   ]
 }

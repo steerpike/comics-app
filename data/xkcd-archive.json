@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3331,
-  "latestNum": 3332,
-  "fetchedAt": "2026-12-03T06:32:05.248Z",
+  "total": 3332,
+  "latestNum": 3333,
+  "fetchedAt": "2026-12-05T00:43:43.568Z",
   "comics": [
     {
       "num": 1,
@@ -23320,6 +23320,13 @@
       "img": "https://imgs.xkcd.com/comics/dark_water.png",
       "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
       "date": "2026-12-02"
+    },
+    {
+      "num": 3333,
+      "title": "Canal Construction",
+      "img": "https://imgs.xkcd.com/comics/canal_construction.png",
+      "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+      "date": "2026-12-04"
     }
   ]
 }
