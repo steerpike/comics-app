@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-06T15:23:09.409Z",
+  "fetchedAt": "2026-12-06T23:58:58.701Z",
   "comics": [
+    {
+      "slug": "ego",
+      "title": "Ego",
+      "img": "https://www.smbc-comics.com/comics/1796428688-20261206.webp",
+      "alt": "Of course I'm not like this but you probably are.",
+      "date": "2026-12-06",
+      "link": "https://www.smbc-comics.com/comic/ego"
+    },
     {
       "slug": "fate",
       "title": "Fate",
@@ -156,14 +164,6 @@
       "alt": "Oh my gosh, now we're getting cast out! Adventure time!",
       "date": "2026-11-17",
       "link": "https://www.smbc-comics.com/comic/butt"
-    },
-    {
-      "slug": "cats-2",
-      "title": "Cats",
-      "img": "https://www.smbc-comics.com/comics/1794795615-20261116.png",
-      "alt": "I heard you like nice jokes about cats?",
-      "date": "2026-11-16",
-      "link": "https://www.smbc-comics.com/comic/cats-2"
     }
   ]
 }
