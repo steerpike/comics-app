@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3333,
-  "fetchedAt": "2026-12-06T23:58:58.226Z",
+  "latestNum": 3334,
+  "fetchedAt": "2026-12-07T18:44:39.126Z",
   "comics": [
+    {
+      "num": 3334,
+      "title": "Metacleaner",
+      "img": "https://imgs.xkcd.com/comics/metacleaner.png",
+      "alt": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.",
+      "date": "2026-12-07"
+    },
     {
       "num": 3333,
       "title": "Canal Construction",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/forms_of_water.png",
       "alt": "The 'light' refers to bremsstrahlung.",
       "date": "2026-10-23"
-    },
-    {
-      "num": 3314,
-      "title": "Vulnerability",
-      "img": "https://imgs.xkcd.com/comics/vulnerability.png",
-      "alt": "Other numbers are largely unaffected, but anyone using '4' for their certificate key is urged to upgrade to '5'.",
-      "date": "2026-10-21"
     }
   ]
 }

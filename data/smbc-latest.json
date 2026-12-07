@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-06T23:58:58.701Z",
+  "fetchedAt": "2026-12-07T18:44:54.294Z",
   "comics": [
+    {
+      "slug": "shared",
+      "title": "Shared",
+      "img": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
+      "alt": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
+      "date": "2026-12-07",
+      "link": "https://www.smbc-comics.com/comic/shared"
+    },
     {
       "slug": "ego",
       "title": "Ego",
@@ -156,14 +164,6 @@
       "alt": "Humans never get over it and become miserable and resentful. Point is, nobody notices the difference.",
       "date": "2026-11-18",
       "link": "https://www.smbc-comics.com/comic/formal"
-    },
-    {
-      "slug": "butt",
-      "title": "Butt",
-      "img": "https://www.smbc-comics.com/comics/1794795693-20261117.png",
-      "alt": "Oh my gosh, now we're getting cast out! Adventure time!",
-      "date": "2026-11-17",
-      "link": "https://www.smbc-comics.com/comic/butt"
     }
   ]
 }
