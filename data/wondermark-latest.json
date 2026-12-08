@@ -3,8 +3,24 @@
   "name": "Wondermark",
   "url": "https://wondermark.com",
   "attribution": "Wondermark by David Malki!",
-  "fetchedAt": "2026-12-06T23:58:59.382Z",
+  "fetchedAt": "2026-12-08T17:50:25.161Z",
   "comics": [
+    {
+      "num": 1592,
+      "title": "#1592; Term After Term",
+      "img": "https://wondermark.com/wp-content/uploads/2026/12/2026-12-08-1592elected_1600px.jpg",
+      "alt": "",
+      "date": "2026-12-08",
+      "link": "https://wondermark.com/c/1592/"
+    },
+    {
+      "num": 0,
+      "title": "My new game NOODLE BATTLE is now available!",
+      "img": "https://wondermark.com/wp-content/uploads/2026/12/noodle_playtest2-1024x714.jpg",
+      "alt": "",
+      "date": "2026-12-07",
+      "link": "https://wondermark.com/my-new-game-noodle-battle-is-now-available/"
+    },
     {
       "num": 1591,
       "title": "#1591; Feed Me, See More",
@@ -68,22 +84,6 @@
       "alt": "",
       "date": "2026-06-06",
       "link": "https://wondermark.com/c/1587/"
-    },
-    {
-      "num": 1586,
-      "title": "#1586; In which a Deuce is Cubed",
-      "img": "https://wondermark.com/wp-content/uploads/2026/06/2026-06-01-1586jet_1600px.png",
-      "alt": "",
-      "date": "2026-06-02",
-      "link": "https://wondermark.com/c/1586/"
-    },
-    {
-      "num": 0,
-      "title": "Bolted! Fulfillment Update",
-      "img": "https://wondermark.com/wp-content/uploads/2026/05/Screenshot-2026-05-25-at-12.46.57-PM.png",
-      "alt": "",
-      "date": "2026-05-25",
-      "link": "https://wondermark.com/bolted-fulfillment-update/"
     }
   ]
 }

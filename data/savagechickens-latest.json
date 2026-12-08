@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-07T18:45:10.001Z",
+  "fetchedAt": "2026-12-08T17:50:25.949Z",
   "comics": [
+    {
+      "slug": "advice-2",
+      "title": "Advice",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenadvicespecific.jpg",
+      "alt": "Advice",
+      "date": "2026-12-08",
+      "link": "https://www.savagechickens.com/2026/12/advice-2.html"
+    },
     {
       "slug": "dog-ouija",
       "title": "Dog Ouija",
@@ -76,14 +84,6 @@
       "alt": "Thinking",
       "date": "2026-11-25",
       "link": "https://www.savagechickens.com/2026/11/thinking.html"
-    },
-    {
-      "slug": "shop-shop-shop",
-      "title": "Shop Shop Shop",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenshopshopshop.jpg",
-      "alt": "Shop Shop Shop",
-      "date": "2026-11-24",
-      "link": "https://www.savagechickens.com/2026/11/shop-shop-shop.html"
     }
   ]
 }

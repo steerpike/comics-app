@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-06T23:58:58.359Z",
+  "fetchedAt": "2026-12-08T17:50:24.022Z",
   "comics": [
+    {
+      "num": 4551,
+      "title": "this comic is about Bell Canada",
+      "img": "http://www.qwantz.com/comics/comic2-5249.png",
+      "alt": "every company you've ever interacted with in your entire life will now allow this to happen to them at least once every six months forever and ever amen, so don't forget to change your passwords, your phone number, and your home address regularly.  also your name",
+      "date": "2026-12-07",
+      "link": "http://www.qwantz.com/index.php?comic=4551"
+    },
     {
       "num": 4550,
       "title": "fruitlessly but never hopelessly: the t-rex story.  also the guy in the park with an easel story",
@@ -76,14 +84,6 @@
       "alt": "As a member of the first generation to ever invent synonymizing ",
       "date": "2026-11-13",
       "link": "http://www.qwantz.com/index.php?comic=4542"
-    },
-    {
-      "num": 4541,
-      "title": "t-rex and the costumed party",
-      "img": "http://www.qwantz.com/comics/comic2-5239.png",
-      "alt": "why didn't you just SAY so",
-      "date": "2026-11-11",
-      "link": "http://www.qwantz.com/index.php?comic=4541"
     }
   ]
 }

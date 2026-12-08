@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-07T18:44:54.294Z",
+  "fetchedAt": "2026-12-08T17:50:24.359Z",
   "comics": [
+    {
+      "slug": "mantis",
+      "title": "Mantis",
+      "img": "https://www.smbc-comics.com/comics/1796699863-20261208.webp",
+      "alt": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
+      "date": "2026-12-08",
+      "link": "https://www.smbc-comics.com/comic/mantis"
+    },
     {
       "slug": "shared",
       "title": "Shared",
@@ -156,14 +164,6 @@
       "alt": "We are LEGION.",
       "date": "2026-11-19",
       "link": "https://www.smbc-comics.com/comic/juice-3"
-    },
-    {
-      "slug": "formal",
-      "title": "Formal",
-      "img": "https://www.smbc-comics.com/comics/1794795738-20261118.webp",
-      "alt": "Humans never get over it and become miserable and resentful. Point is, nobody notices the difference.",
-      "date": "2026-11-18",
-      "link": "https://www.smbc-comics.com/comic/formal"
     }
   ]
 }

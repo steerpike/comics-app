@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 120,
-  "highestNum": 4550,
-  "fetchedAt": "2026-12-05T00:43:43.753Z",
+  "total": 121,
+  "highestNum": 4551,
+  "fetchedAt": "2026-12-08T17:50:24.023Z",
   "comics": [
     {
       "num": 4431,
@@ -963,6 +963,14 @@
       "alt": "i know my face is an endlessly fascinating subject that anyone could spend decades in study of and count themselves lucky, OBVIOUSLY I DO, but come on.  i got places to be",
       "date": "2026-12-04",
       "link": "http://www.qwantz.com/index.php?comic=4550"
+    },
+    {
+      "num": 4551,
+      "title": "this comic is about Bell Canada",
+      "img": "http://www.qwantz.com/comics/comic2-5249.png",
+      "alt": "every company you've ever interacted with in your entire life will now allow this to happen to them at least once every six months forever and ever amen, so don't forget to change your passwords, your phone number, and your home address regularly.  also your name",
+      "date": "2026-12-07",
+      "link": "http://www.qwantz.com/index.php?comic=4551"
     }
   ]
 }
