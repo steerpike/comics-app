@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 121,
-  "highestNum": 4551,
-  "fetchedAt": "2026-12-08T17:50:24.023Z",
+  "total": 122,
+  "highestNum": 4552,
+  "fetchedAt": "2026-12-09T20:10:36.284Z",
   "comics": [
     {
       "num": 4431,
@@ -971,6 +971,14 @@
       "alt": "every company you've ever interacted with in your entire life will now allow this to happen to them at least once every six months forever and ever amen, so don't forget to change your passwords, your phone number, and your home address regularly.  also your name",
       "date": "2026-12-07",
       "link": "http://www.qwantz.com/index.php?comic=4551"
+    },
+    {
+      "num": 4552,
+      "title": "behold!  the rare comic that, arguably, does not work better when you add \"&butiwouldratherbereading=thelastdinosaurcomicever\" to the url",
+      "img": "http://www.qwantz.com/comics/comic2-5250.png",
+      "alt": "furthermore, if an asteroid ended life as we know it on our world but it was somehow boring, i would be dino-SNORE.  if it ended life as we know it on our world while also somehow knocking me to the edge of a large body of water, i would be dino-SHORE.  if it ended life as we know it on our world while turning me into a marshmallow and pressing me between two graham crackers with a bit of chocolate i would be dino-SMORE.  you get it.",
+      "date": "2026-12-09",
+      "link": "http://www.qwantz.com/index.php?comic=4552"
     }
   ]
 }

@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-09T03:24:17.214Z",
+  "fetchedAt": "2026-12-09T20:10:38.317Z",
   "comics": [
+    {
+      "slug": "know-the-symptoms",
+      "title": "Know The Symptoms",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenknowthesymptoms.jpg",
+      "alt": "Know The Symptoms",
+      "date": "2026-12-09",
+      "link": "https://www.savagechickens.com/2026/12/know-the-symptoms.html"
+    },
     {
       "slug": "advice-2",
       "title": "Advice",
@@ -76,14 +84,6 @@
       "alt": "Research",
       "date": "2026-11-26",
       "link": "https://www.savagechickens.com/2026/11/research.html"
-    },
-    {
-      "slug": "thinking",
-      "title": "Thinking",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenthinking.jpg",
-      "alt": "Thinking",
-      "date": "2026-11-25",
-      "link": "https://www.savagechickens.com/2026/11/thinking.html"
     }
   ]
 }

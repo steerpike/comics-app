@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-09T03:24:14.271Z",
+  "fetchedAt": "2026-12-09T20:10:36.668Z",
   "comics": [
+    {
+      "slug": "ray",
+      "title": "Ray",
+      "img": "https://www.smbc-comics.com/comics/1796699901-20261209.webp",
+      "alt": "My wife didn't think this was funny so I fired gamma rays in every direction.",
+      "date": "2026-12-09",
+      "link": "https://www.smbc-comics.com/comic/ray"
+    },
     {
       "slug": "mantis",
       "title": "Mantis",
@@ -156,14 +164,6 @@
       "alt": "The key is to do this the day you retire.",
       "date": "2026-11-20",
       "link": "https://www.smbc-comics.com/comic/ed"
-    },
-    {
-      "slug": "juice-3",
-      "title": "Juice",
-      "img": "https://www.smbc-comics.com/comics/1795043823-20261119.webp",
-      "alt": "We are LEGION.",
-      "date": "2026-11-19",
-      "link": "https://www.smbc-comics.com/comic/juice-3"
     }
   ]
 }

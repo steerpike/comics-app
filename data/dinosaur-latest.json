@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-09T03:24:14.085Z",
+  "fetchedAt": "2026-12-09T20:10:36.283Z",
   "comics": [
+    {
+      "num": 4552,
+      "title": "behold!  the rare comic that, arguably, does not work better when you add \"&butiwouldratherbereading=thelastdinosaurcomicever\" to the url",
+      "img": "http://www.qwantz.com/comics/comic2-5250.png",
+      "alt": "furthermore, if an asteroid ended life as we know it on our world but it was somehow boring, i would be dino-SNORE.  if it ended life as we know it on our world while also somehow knocking me to the edge of a large body of water, i would be dino-SHORE.  if it ended life as we know it on our world while turning me into a marshmallow and pressing me between two graham crackers with a bit of chocolate i would be dino-SMORE.  you get it.",
+      "date": "2026-12-09",
+      "link": "http://www.qwantz.com/index.php?comic=4552"
+    },
     {
       "num": 4551,
       "title": "this comic is about Bell Canada",
@@ -76,14 +84,6 @@
       "alt": "I TRIED TO GET THEM INTERESTED IN ANYTHING ELSE BUT THEY JUST TALKED ABOUT THE COMFORTING HUM OF VACUUM TUBES",
       "date": "2026-11-16",
       "link": "http://www.qwantz.com/index.php?comic=4543"
-    },
-    {
-      "num": 4542,
-      "title": "sorry for inventing sex and drugs; i don't know WHAT i was on",
-      "img": "http://www.qwantz.com/comics/comic2-5240.png",
-      "alt": "As a member of the first generation to ever invent synonymizing ",
-      "date": "2026-11-13",
-      "link": "http://www.qwantz.com/index.php?comic=4542"
     }
   ]
 }
