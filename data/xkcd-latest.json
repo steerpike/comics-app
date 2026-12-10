@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3334,
-  "fetchedAt": "2026-12-09T20:10:35.837Z",
+  "latestNum": 3335,
+  "fetchedAt": "2026-12-10T22:07:38.062Z",
   "comics": [
+    {
+      "num": 3335,
+      "title": "Restrictions",
+      "img": "https://imgs.xkcd.com/comics/restrictions.png",
+      "alt": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
+      "date": "2026-12-09"
+    },
     {
       "num": 3334,
       "title": "Metacleaner",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/siege_engine.png",
       "alt": "They initially thought the containment structure alone would be sufficient, but for good measure they decided to include the Elephant's Foot inside.",
       "date": "2026-10-26"
-    },
-    {
-      "num": 3315,
-      "title": "Forms of Water",
-      "img": "https://imgs.xkcd.com/comics/forms_of_water.png",
-      "alt": "The 'light' refers to bremsstrahlung.",
-      "date": "2026-10-23"
     }
   ]
 }

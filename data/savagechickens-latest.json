@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-09T20:10:38.317Z",
+  "fetchedAt": "2026-12-10T22:07:44.531Z",
   "comics": [
+    {
+      "slug": "stressed-2",
+      "title": "Stressed",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenstressed.jpg",
+      "alt": "Stressed",
+      "date": "2026-12-10",
+      "link": "https://www.savagechickens.com/2026/12/stressed-2.html"
+    },
     {
       "slug": "know-the-symptoms",
       "title": "Know The Symptoms",
@@ -76,14 +84,6 @@
       "alt": "Return of Grumblotron!",
       "date": "2026-11-27",
       "link": "https://www.savagechickens.com/2026/11/return-of-grumblotron.html"
-    },
-    {
-      "slug": "research",
-      "title": "Research",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenresearch.jpg",
-      "alt": "Research",
-      "date": "2026-11-26",
-      "link": "https://www.savagechickens.com/2026/11/research.html"
     }
   ]
 }

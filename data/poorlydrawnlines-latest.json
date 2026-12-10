@@ -3,8 +3,16 @@
   "name": "Poorly Drawn Lines",
   "url": "https://poorlydrawnlines.com",
   "attribution": "Poorly Drawn Lines by Reza Farazmand",
-  "fetchedAt": "2026-12-09T20:10:37.999Z",
+  "fetchedAt": "2026-12-10T22:07:44.072Z",
   "comics": [
+    {
+      "slug": "something-crazy",
+      "title": "Something Crazy",
+      "img": "https://poorlydrawnlines.com/wp-content/uploads/2026/12/crazy-in-there-1024x979.png",
+      "alt": "",
+      "date": "2026-12-09",
+      "link": "https://poorlydrawnlines.com/comic/something-crazy/"
+    },
     {
       "slug": "on-the-road",
       "title": "On the Road",
@@ -76,14 +84,6 @@
       "alt": "",
       "date": "2026-09-25",
       "link": "https://poorlydrawnlines.com/comic/coming-to-life/"
-    },
-    {
-      "slug": "must-be-new",
-      "title": "Must Be New",
-      "img": "https://poorlydrawnlines.com/wp-content/uploads/2026/09/the-rule.png",
-      "alt": "",
-      "date": "2026-09-24",
-      "link": "https://poorlydrawnlines.com/comic/must-be-new/"
     }
   ]
 }
