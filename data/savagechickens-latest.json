@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-10T22:07:44.531Z",
+  "fetchedAt": "2026-12-11T22:59:50.265Z",
   "comics": [
+    {
+      "slug": "the-climb",
+      "title": "The Climb",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickentheclimb.jpg",
+      "alt": "The Climb",
+      "date": "2026-12-11",
+      "link": "https://www.savagechickens.com/2026/12/the-climb.html"
+    },
     {
       "slug": "stressed-2",
       "title": "Stressed",
@@ -76,14 +84,6 @@
       "alt": "First Date Questions",
       "date": "2026-11-30",
       "link": "https://www.savagechickens.com/2026/11/first-date-questions.html"
-    },
-    {
-      "slug": "return-of-grumblotron",
-      "title": "Return of Grumblotron!",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickengrumblotron2.jpg",
-      "alt": "Return of Grumblotron!",
-      "date": "2026-11-27",
-      "link": "https://www.savagechickens.com/2026/11/return-of-grumblotron.html"
     }
   ]
 }

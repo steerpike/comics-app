@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-10T22:07:38.744Z",
+  "fetchedAt": "2026-12-11T22:59:45.907Z",
   "comics": [
+    {
+      "slug": "yay",
+      "title": "Yay",
+      "img": "https://www.smbc-comics.com/comics/1796927851-20261211.webp",
+      "alt": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
+      "date": "2026-12-11",
+      "link": "https://www.smbc-comics.com/comic/yay"
+    },
     {
       "slug": "cleo",
       "title": "Cleo",
@@ -156,14 +164,6 @@
       "alt": "I hate when the bonus panel is better than the comic.",
       "date": "2026-11-22",
       "link": "https://www.smbc-comics.com/comic/order-4"
-    },
-    {
-      "slug": "fable-2",
-      "title": "Fable",
-      "img": "https://www.smbc-comics.com/comics/1795144989-20261121-edit.png",
-      "alt": "This is why adults are always well-behaved.",
-      "date": "2026-11-21",
-      "link": "https://www.smbc-comics.com/comic/fable-2"
     }
   ]
 }

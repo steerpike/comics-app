@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-10T22:07:38.387Z",
+  "fetchedAt": "2026-12-11T22:59:45.620Z",
   "comics": [
+    {
+      "num": 4553,
+      "title": "Jay, Matt: if you ever want to make Nirvanna The Band The Show The Movie The Novelization, I stand ready.",
+      "img": "http://www.qwantz.com/comics/comic2-5251.png",
+      "alt": "there are multiple versions of the film though I of course am novelizing only the first one, featuring Guy Who Breaks Into A Jog.  If you're watching the third version you'll notice Ladies In Hats With Girls In Hats instead; that's a whole different novel",
+      "date": "2026-12-11",
+      "link": "http://www.qwantz.com/index.php?comic=4553"
+    },
     {
       "num": 4552,
       "title": "behold!  the rare comic that, arguably, does not work better when you add \"&butiwouldratherbereading=thelastdinosaurcomicever\" to the url",
@@ -76,14 +84,6 @@
       "alt": "a household black hole would be useful for waste disposal, though this could cause the black hole to grow over time.  the brutal consequences of this are an exercise left for the reader",
       "date": "2026-11-18",
       "link": "http://www.qwantz.com/index.php?comic=4544"
-    },
-    {
-      "num": 4543,
-      "title": "born too soon for arrays of blinky lights on spaceships; too late for arrays of blinky lights on early computers",
-      "img": "http://www.qwantz.com/comics/comic2-5241.png",
-      "alt": "I TRIED TO GET THEM INTERESTED IN ANYTHING ELSE BUT THEY JUST TALKED ABOUT THE COMFORTING HUM OF VACUUM TUBES",
-      "date": "2026-11-16",
-      "link": "http://www.qwantz.com/index.php?comic=4543"
     }
   ]
 }

@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3335,
-  "fetchedAt": "2026-12-10T22:07:38.062Z",
+  "latestNum": 3336,
+  "fetchedAt": "2026-12-11T22:59:45.313Z",
   "comics": [
+    {
+      "num": 3336,
+      "title": "Bank Exchange",
+      "img": "https://imgs.xkcd.com/comics/bank_exchange.png",
+      "alt": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+      "date": "2026-12-11"
+    },
     {
       "num": 3335,
       "title": "Restrictions",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/gravitational_square_wave.png",
       "alt": "Depending on the energy deposition I can manage, it might also be a fun prank on the rest of the Earth.",
       "date": "2026-10-28"
-    },
-    {
-      "num": 3316,
-      "title": "Siege Engine",
-      "img": "https://imgs.xkcd.com/comics/siege_engine.png",
-      "alt": "They initially thought the containment structure alone would be sufficient, but for good measure they decided to include the Elephant's Foot inside.",
-      "date": "2026-10-26"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 122,
-  "highestNum": 4552,
-  "fetchedAt": "2026-12-09T20:10:36.284Z",
+  "total": 123,
+  "highestNum": 4553,
+  "fetchedAt": "2026-12-11T22:59:45.621Z",
   "comics": [
     {
       "num": 4431,
@@ -979,6 +979,14 @@
       "alt": "furthermore, if an asteroid ended life as we know it on our world but it was somehow boring, i would be dino-SNORE.  if it ended life as we know it on our world while also somehow knocking me to the edge of a large body of water, i would be dino-SHORE.  if it ended life as we know it on our world while turning me into a marshmallow and pressing me between two graham crackers with a bit of chocolate i would be dino-SMORE.  you get it.",
       "date": "2026-12-09",
       "link": "http://www.qwantz.com/index.php?comic=4552"
+    },
+    {
+      "num": 4553,
+      "title": "Jay, Matt: if you ever want to make Nirvanna The Band The Show The Movie The Novelization, I stand ready.",
+      "img": "http://www.qwantz.com/comics/comic2-5251.png",
+      "alt": "there are multiple versions of the film though I of course am novelizing only the first one, featuring Guy Who Breaks Into A Jog.  If you're watching the third version you'll notice Ladies In Hats With Girls In Hats instead; that's a whole different novel",
+      "date": "2026-12-11",
+      "link": "http://www.qwantz.com/index.php?comic=4553"
     }
   ]
 }
