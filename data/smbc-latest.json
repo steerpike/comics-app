@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-12T21:45:04.281Z",
+  "fetchedAt": "2026-12-13T21:01:43.842Z",
   "comics": [
+    {
+      "slug": "clearing",
+      "title": "Clearing",
+      "img": "https://www.smbc-comics.com/comics/1797132099-20261213.webp",
+      "alt": "Tell me the answer or I'll show you my wetlab!",
+      "date": "2026-12-13",
+      "link": "https://www.smbc-comics.com/comic/clearing"
+    },
     {
       "slug": "language-7",
       "title": "Language",
@@ -156,14 +164,6 @@
       "alt": "Look at that loser, getting with a girlfriend who lacks guaranteed reproductive capacity.",
       "date": "2026-11-24",
       "link": "https://www.smbc-comics.com/comic/vintage-2"
-    },
-    {
-      "slug": "see-2",
-      "title": "See",
-      "img": "https://www.smbc-comics.com/comics/1795401592-20261123.png",
-      "alt": "Sorry.",
-      "date": "2026-11-23",
-      "link": "https://www.smbc-comics.com/comic/see-2"
     }
   ]
 }
