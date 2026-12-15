@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 123,
-  "highestNum": 4553,
-  "fetchedAt": "2026-12-11T22:59:45.621Z",
+  "total": 124,
+  "highestNum": 4554,
+  "fetchedAt": "2026-12-15T00:53:46.103Z",
   "comics": [
     {
       "num": 4431,
@@ -987,6 +987,14 @@
       "alt": "there are multiple versions of the film though I of course am novelizing only the first one, featuring Guy Who Breaks Into A Jog.  If you're watching the third version you'll notice Ladies In Hats With Girls In Hats instead; that's a whole different novel",
       "date": "2026-12-11",
       "link": "http://www.qwantz.com/index.php?comic=4553"
+    },
+    {
+      "num": 4554,
+      "title": "fred ott's LIE",
+      "img": "http://www.qwantz.com/comics/comic2-5252.png",
+      "alt": "okay after the first sentence this is less ",
+      "date": "2026-12-14",
+      "link": "http://www.qwantz.com/index.php?comic=4554"
     }
   ]
 }

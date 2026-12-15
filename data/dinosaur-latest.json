@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-13T21:01:43.629Z",
+  "fetchedAt": "2026-12-15T00:53:46.102Z",
   "comics": [
+    {
+      "num": 4554,
+      "title": "fred ott's LIE",
+      "img": "http://www.qwantz.com/comics/comic2-5252.png",
+      "alt": "okay after the first sentence this is less ",
+      "date": "2026-12-14",
+      "link": "http://www.qwantz.com/index.php?comic=4554"
+    },
     {
       "num": 4553,
       "title": "Jay, Matt: if you ever want to make Nirvanna The Band The Show The Movie The Novelization, I stand ready.",
@@ -76,14 +84,6 @@
       "alt": "three: I can tell you're already judging??",
       "date": "2026-11-20",
       "link": "http://www.qwantz.com/index.php?comic=4545"
-    },
-    {
-      "num": 4544,
-      "title": "i'm reliably informed that romulans use an artificial quantum singularity for their household chores",
-      "img": "http://www.qwantz.com/comics/comic2-5242.png",
-      "alt": "a household black hole would be useful for waste disposal, though this could cause the black hole to grow over time.  the brutal consequences of this are an exercise left for the reader",
-      "date": "2026-11-18",
-      "link": "http://www.qwantz.com/index.php?comic=4544"
     }
   ]
 }

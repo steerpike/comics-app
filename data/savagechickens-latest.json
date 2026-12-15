@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-13T21:01:45.310Z",
+  "fetchedAt": "2026-12-15T00:53:49.236Z",
   "comics": [
+    {
+      "slug": "wish-list-2",
+      "title": "Wish List",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenwishlist-1.jpg",
+      "alt": "Wish List",
+      "date": "2026-12-14",
+      "link": "https://www.savagechickens.com/2026/12/wish-list-2.html"
+    },
     {
       "slug": "the-climb",
       "title": "The Climb",
@@ -76,14 +84,6 @@
       "alt": "Too Early",
       "date": "2026-12-01",
       "link": "https://www.savagechickens.com/2026/12/too-early.html"
-    },
-    {
-      "slug": "first-date-questions",
-      "title": "First Date Questions",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenfirstdatequestions.jpg",
-      "alt": "First Date Questions",
-      "date": "2026-11-30",
-      "link": "https://www.savagechickens.com/2026/11/first-date-questions.html"
     }
   ]
 }

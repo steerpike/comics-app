@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-13T21:01:43.842Z",
+  "fetchedAt": "2026-12-15T00:53:46.474Z",
   "comics": [
+    {
+      "slug": "solved-2",
+      "title": "Solved",
+      "img": "https://www.smbc-comics.com/comics/1797229952-20261214.png",
+      "alt": "His last words are him gurgling that he doesn't get it.",
+      "date": "2026-12-14",
+      "link": "https://www.smbc-comics.com/comic/solved-2"
+    },
     {
       "slug": "clearing",
       "title": "Clearing",
@@ -156,14 +164,6 @@
       "alt": "Is that a dairy human or a meat human?",
       "date": "2026-11-25",
       "link": "https://www.smbc-comics.com/comic/wowww"
-    },
-    {
-      "slug": "vintage-2",
-      "title": "Vintage",
-      "img": "https://www.smbc-comics.com/comics/1795488907-20261124.webp",
-      "alt": "Look at that loser, getting with a girlfriend who lacks guaranteed reproductive capacity.",
-      "date": "2026-11-24",
-      "link": "https://www.smbc-comics.com/comic/vintage-2"
     }
   ]
 }
