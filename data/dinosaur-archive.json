@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 124,
-  "highestNum": 4554,
-  "fetchedAt": "2026-12-15T00:53:46.103Z",
+  "total": 125,
+  "highestNum": 4555,
+  "fetchedAt": "2026-12-16T16:49:41.169Z",
   "comics": [
     {
       "num": 4431,
@@ -995,6 +995,14 @@
       "alt": "okay after the first sentence this is less ",
       "date": "2026-12-14",
       "link": "http://www.qwantz.com/index.php?comic=4554"
+    },
+    {
+      "num": 4555,
+      "title": "ever wish you lived in a castle?  well hey here is a comic specifically engineered for you AND YOU ALONE",
+      "img": "http://www.qwantz.com/comics/comic2-5253.png",
+      "alt": "later on everyone discovers they're kinda cold and drafty but that's nothing a big chunky sweater and a nice cup of tea won't fix",
+      "date": "2026-12-16",
+      "link": "http://www.qwantz.com/index.php?comic=4555"
     }
   ]
 }

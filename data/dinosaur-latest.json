@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-16T01:59:55.864Z",
+  "fetchedAt": "2026-12-16T16:49:41.167Z",
   "comics": [
+    {
+      "num": 4555,
+      "title": "ever wish you lived in a castle?  well hey here is a comic specifically engineered for you AND YOU ALONE",
+      "img": "http://www.qwantz.com/comics/comic2-5253.png",
+      "alt": "later on everyone discovers they're kinda cold and drafty but that's nothing a big chunky sweater and a nice cup of tea won't fix",
+      "date": "2026-12-16",
+      "link": "http://www.qwantz.com/index.php?comic=4555"
+    },
     {
       "num": 4554,
       "title": "fred ott's LIE",
@@ -76,14 +84,6 @@
       "alt": "SO MUCH SO THAT I WILL BE RECALLING IT PRECISELY ONE YEAR FROM TODAY!!",
       "date": "2026-11-23",
       "link": "http://www.qwantz.com/index.php?comic=4546"
-    },
-    {
-      "num": 4545,
-      "title": "\"who among us hasn't tried our dog's food?\" i say, expecting applause, but getting only silence and confused looks.  i quickly try to pivot to my question being a joke; it is not a credible attempt",
-      "img": "http://www.qwantz.com/comics/comic2-5243.png",
-      "alt": "three: I can tell you're already judging??",
-      "date": "2026-11-20",
-      "link": "http://www.qwantz.com/index.php?comic=4545"
     }
   ]
 }

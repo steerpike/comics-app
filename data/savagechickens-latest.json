@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-16T01:59:59.185Z",
+  "fetchedAt": "2026-12-16T16:49:44.871Z",
   "comics": [
+    {
+      "slug": "incident",
+      "title": "Incident",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenxmasincident.jpg",
+      "alt": "Incident",
+      "date": "2026-12-16",
+      "link": "https://www.savagechickens.com/2026/12/incident.html"
+    },
     {
       "slug": "disappointed-giraffe",
       "title": "Disappointed Giraffe",
@@ -76,14 +84,6 @@
       "alt": "Yelling About The Weather",
       "date": "2026-12-03",
       "link": "https://www.savagechickens.com/2026/12/yelling-about-the-weather.html"
-    },
-    {
-      "slug": "a-i-is-the-future",
-      "title": "A.I. Is The Future",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenaiisthefuture.jpg",
-      "alt": "A.I. Is The Future",
-      "date": "2026-12-02",
-      "link": "https://www.savagechickens.com/2026/12/a-i-is-the-future.html"
     }
   ]
 }
