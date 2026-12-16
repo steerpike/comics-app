@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-15T00:53:46.474Z",
+  "fetchedAt": "2026-12-16T01:59:56.063Z",
   "comics": [
+    {
+      "slug": "aaa-2",
+      "title": "AAA",
+      "img": "https://www.smbc-comics.com/comics/1797299037-20261215.webp",
+      "alt": "He also starts yelling about how he's flying whenever he gets on a plane.",
+      "date": "2026-12-15",
+      "link": "https://www.smbc-comics.com/comic/aaa-2"
+    },
     {
       "slug": "solved-2",
       "title": "Solved",
@@ -156,14 +164,6 @@
       "alt": "The good news is many of us already have a lot of void-time already.",
       "date": "2026-11-26",
       "link": "https://www.smbc-comics.com/comic/staring"
-    },
-    {
-      "slug": "wowww",
-      "title": "Wowww",
-      "img": "https://www.smbc-comics.com/comics/1795562858-20261125-edit.png",
-      "alt": "Is that a dairy human or a meat human?",
-      "date": "2026-11-25",
-      "link": "https://www.smbc-comics.com/comic/wowww"
     }
   ]
 }
