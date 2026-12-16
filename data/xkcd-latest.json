@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3337,
-  "fetchedAt": "2026-12-16T16:49:40.848Z",
+  "latestNum": 3338,
+  "fetchedAt": "2026-12-16T23:50:30.227Z",
   "comics": [
+    {
+      "num": 3338,
+      "title": "Internet Friends",
+      "img": "https://imgs.xkcd.com/comics/internet_friends.png",
+      "alt": "Hello, internet friends.",
+      "date": "2026-12-16"
+    },
     {
       "num": 3337,
       "title": "Helicopter Tree Trimming",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/elevators.png",
       "alt": "\"A reusable elevator would also be great because we'd save so much on the bulky and expensive shields that people currently use to avoid bruises and rug burns when sliding down the stairs.\"",
       "date": "2026-11-02"
-    },
-    {
-      "num": 3318,
-      "title": "Earth Sized Planets",
-      "img": "https://imgs.xkcd.com/comics/earth_sized_planets.png",
-      "alt": "It probably has an icy mantle over the real silicate geology, but I'm hoping something weird happened to burn off most of the water like with Io.",
-      "date": "2026-10-30"
     }
   ]
 }

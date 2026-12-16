@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3336,
-  "latestNum": 3337,
-  "fetchedAt": "2026-12-16T01:59:55.479Z",
+  "total": 3337,
+  "latestNum": 3338,
+  "fetchedAt": "2026-12-16T23:50:30.238Z",
   "comics": [
     {
       "num": 1,
@@ -23355,6 +23355,13 @@
       "img": "https://imgs.xkcd.com/comics/helicopter_tree_trimming.png",
       "alt": "While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.",
       "date": "2026-12-14"
+    },
+    {
+      "num": 3338,
+      "title": "Internet Friends",
+      "img": "https://imgs.xkcd.com/comics/internet_friends.png",
+      "alt": "Hello, internet friends.",
+      "date": "2026-12-16"
     }
   ]
 }
