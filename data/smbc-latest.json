@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-17T12:35:12.771Z",
+  "fetchedAt": "2026-12-17T21:52:42.363Z",
   "comics": [
+    {
+      "slug": "blush",
+      "title": "Blush",
+      "img": "https://www.smbc-comics.com/comics/1797476343-20261217.webp",
+      "alt": "Wonder what the instagram algorithm will do about the viscera.",
+      "date": "2026-12-17",
+      "link": "https://www.smbc-comics.com/comic/blush"
+    },
     {
       "slug": "hook-2",
       "title": "Hook",
@@ -156,14 +164,6 @@
       "alt": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
       "date": "2026-11-28",
       "link": "https://www.smbc-comics.com/comic/mustache"
-    },
-    {
-      "slug": "breed",
-      "title": "Breed",
-      "img": "https://www.smbc-comics.com/comics/1795732278-20261127.webp",
-      "alt": "The worst part is how they kept asking to be probed and looking at you with puppydog eyes.",
-      "date": "2026-11-27",
-      "link": "https://www.smbc-comics.com/comic/breed"
     }
   ]
 }
