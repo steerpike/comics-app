@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-16T23:50:32.849Z",
+  "fetchedAt": "2026-12-17T12:35:15.615Z",
   "comics": [
+    {
+      "slug": "cyberxmas",
+      "title": "CyberXmas",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickencyberxmas.jpg",
+      "alt": "CyberXmas",
+      "date": "2026-12-17",
+      "link": "https://www.savagechickens.com/2026/12/cyberxmas.html"
+    },
     {
       "slug": "incident",
       "title": "Incident",
@@ -76,14 +84,6 @@
       "alt": "It Was The Night",
       "date": "2026-12-04",
       "link": "https://www.savagechickens.com/2026/12/it-was-the-night.html"
-    },
-    {
-      "slug": "yelling-about-the-weather",
-      "title": "Yelling About The Weather",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenyellingabouttheweather.jpg",
-      "alt": "Yelling About The Weather",
-      "date": "2026-12-03",
-      "link": "https://www.savagechickens.com/2026/12/yelling-about-the-weather.html"
     }
   ]
 }
