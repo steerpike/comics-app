@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-17T21:52:45.480Z",
+  "fetchedAt": "2026-12-18T12:10:57.815Z",
   "comics": [
+    {
+      "slug": "kill-the-humans",
+      "title": "Kill The Humans",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenkillthehumans.jpg",
+      "alt": "Kill The Humans",
+      "date": "2026-12-18",
+      "link": "https://www.savagechickens.com/2026/12/kill-the-humans.html"
+    },
     {
       "slug": "cyberxmas",
       "title": "CyberXmas",
@@ -76,14 +84,6 @@
       "alt": "Dog Ouija",
       "date": "2026-12-07",
       "link": "https://www.savagechickens.com/2026/12/dog-ouija.html"
-    },
-    {
-      "slug": "it-was-the-night",
-      "title": "It Was The Night",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenitwasthenight.jpg",
-      "alt": "It Was The Night",
-      "date": "2026-12-04",
-      "link": "https://www.savagechickens.com/2026/12/it-was-the-night.html"
     }
   ]
 }
