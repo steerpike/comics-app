@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-18T12:10:41.756Z",
+  "fetchedAt": "2026-12-18T21:41:18.151Z",
   "comics": [
+    {
+      "slug": "ethics-10",
+      "title": "Ethics",
+      "img": "https://www.smbc-comics.com/comics/1797564336-20261218.webp",
+      "alt": "Deontologists would make great kidnappers, but they're not allowed to :/",
+      "date": "2026-12-18",
+      "link": "https://www.smbc-comics.com/comic/ethics-10"
+    },
     {
       "slug": "blush",
       "title": "Blush",
@@ -156,14 +164,6 @@
       "alt": "Watch over him lord, for he is as trainwrecks are.",
       "date": "2026-11-29",
       "link": "https://www.smbc-comics.com/comic/pray-3"
-    },
-    {
-      "slug": "mustache",
-      "title": "Mustache",
-      "img": "https://www.smbc-comics.com/comics/1795732598-20261128.webp",
-      "alt": "Slightly regretting that I didn't do an earlier version where the guy actually declares his gayest weaknesses.",
-      "date": "2026-11-28",
-      "link": "https://www.smbc-comics.com/comic/mustache"
     }
   ]
 }
