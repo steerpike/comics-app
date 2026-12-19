@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3338,
-  "fetchedAt": "2026-12-18T21:41:17.709Z",
+  "latestNum": 3339,
+  "fetchedAt": "2026-12-19T11:38:27.029Z",
   "comics": [
+    {
+      "num": 3339,
+      "title": "Monthly",
+      "img": "https://imgs.xkcd.com/comics/monthly.png",
+      "alt": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
+      "date": "2026-12-18"
+    },
     {
       "num": 3338,
       "title": "Internet Friends",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/house_majority.png",
       "alt": "For the first time in history, it will be possible for a Democratic Senator from Kansas to see a programmable automatic digital computer.",
       "date": "2026-11-04"
-    },
-    {
-      "num": 3319,
-      "title": "Elevators",
-      "img": "https://imgs.xkcd.com/comics/elevators.png",
-      "alt": "\"A reusable elevator would also be great because we'd save so much on the bulky and expensive shields that people currently use to avoid bruises and rug burns when sliding down the stairs.\"",
-      "date": "2026-11-02"
     }
   ]
 }
