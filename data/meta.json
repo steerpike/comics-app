@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-19T20:58:33.208Z",
+  "fetchedAt": "2026-12-20T11:46:35.477Z",
   "sources": {
     "xkcd": "ok",
     "dinosaur": "ok",
     "smbc": "ok",
-    "wondermark": "ok",
+    "wondermark": "error: Request timed out after 15s for https://wondermark.com/feed/",
     "nedroid": "ok",
     "poorlydrawnlines": "ok",
     "savagechickens": "ok",
