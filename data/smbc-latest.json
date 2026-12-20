@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-20T11:46:19.013Z",
+  "fetchedAt": "2026-12-20T21:13:42.665Z",
   "comics": [
+    {
+      "slug": "fact",
+      "title": "Fact",
+      "img": "https://www.smbc-comics.com/comics/1797738316-20261220.webp",
+      "alt": "One must imagine the Guy on Facebook happy.",
+      "date": "2026-12-20",
+      "link": "https://www.smbc-comics.com/comic/fact"
+    },
     {
       "slug": "below-2",
       "title": "Below",
@@ -156,14 +164,6 @@
       "alt": "I wonder if any traders have this on their graves.",
       "date": "2026-12-01",
       "link": "https://www.smbc-comics.com/comic/kill-2"
-    },
-    {
-      "slug": "nose-elf",
-      "title": "Nose Elf",
-      "img": "https://www.smbc-comics.com/comics/1795996737-noseelf_ad.png",
-      "alt": "What did you think we were crazy? No self? Jesus.",
-      "date": "2026-11-30",
-      "link": "https://www.smbc-comics.com/comic/nose-elf"
     }
   ]
 }
