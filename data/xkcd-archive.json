@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3338,
-  "latestNum": 3339,
-  "fetchedAt": "2026-12-19T11:38:27.040Z",
+  "total": 3339,
+  "latestNum": 3340,
+  "fetchedAt": "2026-12-21T14:32:23.507Z",
   "comics": [
     {
       "num": 1,
@@ -23369,6 +23369,13 @@
       "img": "https://imgs.xkcd.com/comics/monthly.png",
       "alt": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
       "date": "2026-12-18"
+    },
+    {
+      "num": 3340,
+      "title": "Landing Rockets",
+      "img": "https://imgs.xkcd.com/comics/landing_rockets.png",
+      "alt": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
+      "date": "2026-12-21"
     }
   ]
 }

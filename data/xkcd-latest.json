@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3339,
-  "fetchedAt": "2026-12-20T21:13:42.090Z",
+  "latestNum": 3340,
+  "fetchedAt": "2026-12-21T14:32:23.499Z",
   "comics": [
+    {
+      "num": 3340,
+      "title": "Landing Rockets",
+      "img": "https://imgs.xkcd.com/comics/landing_rockets.png",
+      "alt": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
+      "date": "2026-12-21"
+    },
     {
       "num": 3339,
       "title": "Monthly",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/simulation.png",
       "alt": "No matter what I initially open Universe Sandbox to do, I always end up just mashing planets together like a small child making toys kiss.",
       "date": "2026-11-06"
-    },
-    {
-      "num": 3320,
-      "title": "House Majority",
-      "img": "https://imgs.xkcd.com/comics/house_majority.png",
-      "alt": "For the first time in history, it will be possible for a Democratic Senator from Kansas to see a programmable automatic digital computer.",
-      "date": "2026-11-04"
     }
   ]
 }

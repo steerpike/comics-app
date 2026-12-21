@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-20T21:13:44.658Z",
+  "fetchedAt": "2026-12-21T14:32:25.525Z",
   "comics": [
+    {
+      "slug": "this-is-getting-difficult",
+      "title": "This Is Getting Difficult",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenxmaslists.jpg",
+      "alt": "This Is Getting Difficult",
+      "date": "2026-12-21",
+      "link": "https://www.savagechickens.com/2026/12/this-is-getting-difficult.html"
+    },
     {
       "slug": "kill-the-humans",
       "title": "Kill The Humans",
@@ -76,14 +84,6 @@
       "alt": "Advice",
       "date": "2026-12-08",
       "link": "https://www.savagechickens.com/2026/12/advice-2.html"
-    },
-    {
-      "slug": "dog-ouija",
-      "title": "Dog Ouija",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickendogouija.jpg",
-      "alt": "Dog Ouija",
-      "date": "2026-12-07",
-      "link": "https://www.savagechickens.com/2026/12/dog-ouija.html"
     }
   ]
 }

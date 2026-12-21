@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-20T21:13:42.331Z",
+  "fetchedAt": "2026-12-21T14:32:23.633Z",
   "comics": [
+    {
+      "num": 4556,
+      "title": "unsolicited freelance helpers to the rescue, whether you are aware of it or not!",
+      "img": "http://www.qwantz.com/comics/comic2-5254.png",
+      "alt": "sadly, due to their extinction, we humans will never know for certain which space disasters could've be avoided if there were an unrestrained tyrannosaurus rex and a utahraptor on board",
+      "date": "2026-12-18",
+      "link": "http://www.qwantz.com/index.php?comic=4556"
+    },
     {
       "num": 4555,
       "title": "ever wish you lived in a castle?  well hey here is a comic specifically engineered for you AND YOU ALONE",
@@ -76,14 +84,6 @@
       "alt": "...Sherlock has short temper and a long memory, Utahraptor.",
       "date": "2026-11-27",
       "link": "http://www.qwantz.com/index.php?comic=4547"
-    },
-    {
-      "num": 4546,
-      "title": "this one goes out to everyone on earth EXCEPT the half a million murderers and the quarter of a million who are good at it!  i don't even think \"good at it\" is the right way to describe it actually but my keyboard's backspace key is broken so i'm committed here!  i wish things were otherwise but they aren't!!",
-      "img": "http://www.qwantz.com/comics/comic2-5244.png",
-      "alt": "SO MUCH SO THAT I WILL BE RECALLING IT PRECISELY ONE YEAR FROM TODAY!!",
-      "date": "2026-11-23",
-      "link": "http://www.qwantz.com/index.php?comic=4546"
     }
   ]
 }

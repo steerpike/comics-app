@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 125,
-  "highestNum": 4555,
-  "fetchedAt": "2026-12-16T16:49:41.169Z",
+  "total": 126,
+  "highestNum": 4556,
+  "fetchedAt": "2026-12-21T14:32:23.634Z",
   "comics": [
     {
       "num": 4431,
@@ -1003,6 +1003,14 @@
       "alt": "later on everyone discovers they're kinda cold and drafty but that's nothing a big chunky sweater and a nice cup of tea won't fix",
       "date": "2026-12-16",
       "link": "http://www.qwantz.com/index.php?comic=4555"
+    },
+    {
+      "num": 4556,
+      "title": "unsolicited freelance helpers to the rescue, whether you are aware of it or not!",
+      "img": "http://www.qwantz.com/comics/comic2-5254.png",
+      "alt": "sadly, due to their extinction, we humans will never know for certain which space disasters could've be avoided if there were an unrestrained tyrannosaurus rex and a utahraptor on board",
+      "date": "2026-12-18",
+      "link": "http://www.qwantz.com/index.php?comic=4556"
     }
   ]
 }
