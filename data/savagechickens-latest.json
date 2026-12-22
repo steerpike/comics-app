@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-22T00:10:15.622Z",
+  "fetchedAt": "2026-12-22T13:39:57.432Z",
   "comics": [
+    {
+      "slug": "i-am-grondor",
+      "title": "I Am Grondor",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickeniamgrondor.jpg",
+      "alt": "I Am Grondor",
+      "date": "2026-12-22",
+      "link": "https://www.savagechickens.com/2026/12/i-am-grondor.html"
+    },
     {
       "slug": "this-is-getting-difficult",
       "title": "This Is Getting Difficult",
@@ -76,14 +84,6 @@
       "alt": "Know The Symptoms",
       "date": "2026-12-09",
       "link": "https://www.savagechickens.com/2026/12/know-the-symptoms.html"
-    },
-    {
-      "slug": "advice-2",
-      "title": "Advice",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenadvicespecific.jpg",
-      "alt": "Advice",
-      "date": "2026-12-08",
-      "link": "https://www.savagechickens.com/2026/12/advice-2.html"
     }
   ]
 }
