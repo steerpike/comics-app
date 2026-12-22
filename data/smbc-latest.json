@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-22T13:39:55.039Z",
+  "fetchedAt": "2026-12-22T22:49:26.685Z",
   "comics": [
+    {
+      "slug": "rex",
+      "title": "Rex",
+      "img": "https://www.smbc-comics.com/comics/1797902881-20261222.webp",
+      "alt": "It is my sincere hope that within my lifetime we at least do this to a Woolly Mammoth.",
+      "date": "2026-12-22",
+      "link": "https://www.smbc-comics.com/comic/rex"
+    },
     {
       "slug": "math-6",
       "title": "Math",
@@ -156,14 +164,6 @@
       "alt": "Please, METR. I will personally pay for up to 2^12 paperclips.",
       "date": "2026-12-03",
       "link": "https://www.smbc-comics.com/comic/clip"
-    },
-    {
-      "slug": "hem",
-      "title": "Hem",
-      "img": "https://www.smbc-comics.com/comics/1796083134-20261202.webp",
-      "alt": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
-      "date": "2026-12-02",
-      "link": "https://www.smbc-comics.com/comic/hem"
     }
   ]
 }
