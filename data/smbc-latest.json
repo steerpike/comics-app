@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-21T14:32:23.885Z",
+  "fetchedAt": "2026-12-22T00:10:13.370Z",
   "comics": [
+    {
+      "slug": "math-6",
+      "title": "Math",
+      "img": "https://www.smbc-comics.com/comics/1797819486-20261221.webp",
+      "alt": "And don't get me started in the Shitegers.",
+      "date": "2026-12-21",
+      "link": "https://www.smbc-comics.com/comic/math-6"
+    },
     {
       "slug": "fact",
       "title": "Fact",
@@ -156,14 +164,6 @@
       "alt": "Hemingway does okay but it kills him that Fitz's relationship drama gets so much engagement.",
       "date": "2026-12-02",
       "link": "https://www.smbc-comics.com/comic/hem"
-    },
-    {
-      "slug": "kill-2",
-      "title": "Kill",
-      "img": "https://www.smbc-comics.com/comics/1796083095-20261201.webp",
-      "alt": "I wonder if any traders have this on their graves.",
-      "date": "2026-12-01",
-      "link": "https://www.smbc-comics.com/comic/kill-2"
     }
   ]
 }

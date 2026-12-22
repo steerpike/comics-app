@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-21T14:32:26.274Z",
+  "fetchedAt": "2026-12-22T00:10:16.398Z",
   "sources": {
     "xkcd": "ok",
     "dinosaur": "ok",
     "smbc": "ok",
     "wondermark": "ok",
     "nedroid": "ok",
-    "poorlydrawnlines": "error: HTTP 202 for https://poorlydrawnlines.com/feed/",
+    "poorlydrawnlines": "ok",
     "savagechickens": "ok",
     "buttersafe": "ok",
     "loadingartist": "ok"
