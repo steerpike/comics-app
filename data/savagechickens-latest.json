@@ -3,8 +3,16 @@
   "name": "Savage Chickens",
   "url": "https://www.savagechickens.com",
   "attribution": "Savage Chickens by Doug Savage",
-  "fetchedAt": "2026-12-22T22:49:28.401Z",
+  "fetchedAt": "2026-12-23T13:18:12.021Z",
   "comics": [
+    {
+      "slug": "list-weirdo",
+      "title": "List Weirdo",
+      "img": "https://www.savagechickens.com/wp-content/uploads/chickenlistweirdo.jpg",
+      "alt": "List Weirdo",
+      "date": "2026-12-23",
+      "link": "https://www.savagechickens.com/2026/12/list-weirdo.html"
+    },
     {
       "slug": "i-am-grondor",
       "title": "I Am Grondor",
@@ -76,14 +84,6 @@
       "alt": "Stressed",
       "date": "2026-12-10",
       "link": "https://www.savagechickens.com/2026/12/stressed-2.html"
-    },
-    {
-      "slug": "know-the-symptoms",
-      "title": "Know The Symptoms",
-      "img": "https://www.savagechickens.com/wp-content/uploads/chickenknowthesymptoms.jpg",
-      "alt": "Know The Symptoms",
-      "date": "2026-12-09",
-      "link": "https://www.savagechickens.com/2026/12/know-the-symptoms.html"
     }
   ]
 }
