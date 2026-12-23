@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-23T13:17:56.233Z",
+  "fetchedAt": "2026-12-23T22:39:53.373Z",
   "comics": [
+    {
+      "slug": "mime-3",
+      "title": "Mime",
+      "img": "https://www.smbc-comics.com/comics/1798061726-20261224.webp",
+      "alt": "She knew.",
+      "date": "2026-12-23",
+      "link": "https://www.smbc-comics.com/comic/mime-3"
+    },
     {
       "slug": "rex",
       "title": "Rex",
@@ -156,14 +164,6 @@
       "alt": "Not to brag, but I have a BA in ASB.",
       "date": "2026-12-04",
       "link": "https://www.smbc-comics.com/comic/mona"
-    },
-    {
-      "slug": "clip",
-      "title": "Clip",
-      "img": "https://www.smbc-comics.com/comics/1796260986-20261203.webp",
-      "alt": "Please, METR. I will personally pay for up to 2^12 paperclips.",
-      "date": "2026-12-03",
-      "link": "https://www.smbc-comics.com/comic/clip"
     }
   ]
 }

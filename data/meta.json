@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T13:18:12.648Z",
+  "fetchedAt": "2026-12-23T22:39:56.290Z",
   "sources": {
     "xkcd": "ok",
-    "dinosaur": "error: Request timed out after 15s for https://www.qwantz.com/rssfeed.php",
+    "dinosaur": "ok",
     "smbc": "ok",
-    "wondermark": "error: Request timed out after 15s for https://wondermark.com/feed/",
+    "wondermark": "ok",
     "nedroid": "ok",
     "poorlydrawnlines": "ok",
     "savagechickens": "ok",

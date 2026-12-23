@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3340,
-  "fetchedAt": "2026-12-23T13:17:40.380Z",
+  "latestNum": 3341,
+  "fetchedAt": "2026-12-23T22:39:52.901Z",
   "comics": [
+    {
+      "num": 3341,
+      "title": "Observatory",
+      "img": "https://imgs.xkcd.com/comics/observatory.png",
+      "alt": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+      "date": "2026-12-23"
+    },
     {
       "num": 3340,
       "title": "Landing Rockets",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/dragonfly.png",
       "alt": "I'm excited for Dragonfly, because on the list of places in the solar system that I desperately want more pictures from, 'Titan's surface' is right up there at the top with 'Jupiter's atmosphere.'",
       "date": "2026-11-09"
-    },
-    {
-      "num": 3321,
-      "title": "Simulation",
-      "img": "https://imgs.xkcd.com/comics/simulation.png",
-      "alt": "No matter what I initially open Universe Sandbox to do, I always end up just mashing planets together like a small child making toys kiss.",
-      "date": "2026-11-06"
     }
   ]
 }

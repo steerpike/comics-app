@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3339,
-  "latestNum": 3340,
-  "fetchedAt": "2026-12-21T14:32:23.507Z",
+  "total": 3340,
+  "latestNum": 3341,
+  "fetchedAt": "2026-12-23T22:39:52.909Z",
   "comics": [
     {
       "num": 1,
@@ -23376,6 +23376,13 @@
       "img": "https://imgs.xkcd.com/comics/landing_rockets.png",
       "alt": "It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.",
       "date": "2026-12-21"
+    },
+    {
+      "num": 3341,
+      "title": "Observatory",
+      "img": "https://imgs.xkcd.com/comics/observatory.png",
+      "alt": "And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.",
+      "date": "2026-12-23"
     }
   ]
 }
