@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-24T13:27:43.999Z",
+  "fetchedAt": "2026-12-24T22:34:48.106Z",
   "comics": [
+    {
+      "slug": "fly",
+      "title": "Fly",
+      "img": "https://www.smbc-comics.com/comics/1798095490-20261223.webp",
+      "alt": "Kelly said the last panel was too much, but she looks so serene.",
+      "date": "2026-12-24",
+      "link": "https://www.smbc-comics.com/comic/fly"
+    },
     {
       "slug": "mime-3",
       "title": "Mime",
@@ -156,14 +164,6 @@
       "alt": "Later when he returns to slaughter he's way more chill about it.",
       "date": "2026-12-05",
       "link": "https://www.smbc-comics.com/comic/fate"
-    },
-    {
-      "slug": "mona",
-      "title": "Mona",
-      "img": "https://www.smbc-comics.com/comics/1796349656-20261204.webp",
-      "alt": "Not to brag, but I have a BA in ASB.",
-      "date": "2026-12-04",
-      "link": "https://www.smbc-comics.com/comic/mona"
     }
   ]
 }
