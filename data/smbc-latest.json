@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-25T13:16:14.106Z",
+  "fetchedAt": "2026-12-25T22:34:03.098Z",
   "comics": [
+    {
+      "slug": "pray-4",
+      "title": "Pray",
+      "img": "https://www.smbc-comics.com/comics/1798180123-20261225.webp",
+      "alt": "FATALITYYY",
+      "date": "2026-12-25",
+      "link": "https://www.smbc-comics.com/comic/pray-4"
+    },
     {
       "slug": "fly",
       "title": "Fly",
@@ -156,14 +164,6 @@
       "alt": "Of course I'm not like this but you probably are.",
       "date": "2026-12-06",
       "link": "https://www.smbc-comics.com/comic/ego"
-    },
-    {
-      "slug": "fate",
-      "title": "Fate",
-      "img": "https://www.smbc-comics.com/comics/1796427610-20261205.webp",
-      "alt": "Later when he returns to slaughter he's way more chill about it.",
-      "date": "2026-12-05",
-      "link": "https://www.smbc-comics.com/comic/fate"
     }
   ]
 }
