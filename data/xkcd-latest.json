@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3341,
-  "fetchedAt": "2026-12-24T22:34:47.430Z",
+  "latestNum": 3342,
+  "fetchedAt": "2026-12-25T13:16:13.349Z",
   "comics": [
+    {
+      "num": 3342,
+      "title": "Triple Slit Experiment",
+      "img": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
+      "alt": "Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.",
+      "date": "2026-12-25"
+    },
     {
       "num": 3341,
       "title": "Observatory",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/meteor_fear.png",
       "alt": "Don't worry--even though small and potentially deadly meteors hit the ground all the time, statistically you're actually much more likely to die from a rare large one that destroys your whole area!",
       "date": "2026-11-11"
-    },
-    {
-      "num": 3322,
-      "title": "Dragonfly",
-      "img": "https://imgs.xkcd.com/comics/dragonfly.png",
-      "alt": "I'm excited for Dragonfly, because on the list of places in the solar system that I desperately want more pictures from, 'Titan's surface' is right up there at the top with 'Jupiter's atmosphere.'",
-      "date": "2026-11-09"
     }
   ]
 }
