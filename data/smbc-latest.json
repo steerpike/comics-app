@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-27T12:49:22.764Z",
+  "fetchedAt": "2026-12-27T21:57:20.573Z",
   "comics": [
+    {
+      "slug": "models",
+      "title": "Models",
+      "img": "https://www.smbc-comics.com/comics/1798402792-20261226.webp",
+      "alt": "Just because you Econ doesn’t mean you Eshould.",
+      "date": "2026-12-26",
+      "link": "https://www.smbc-comics.com/comic/models"
+    },
     {
       "slug": "pray-4",
       "title": "Pray",
@@ -156,14 +164,6 @@
       "alt": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
       "date": "2026-12-07",
       "link": "https://www.smbc-comics.com/comic/shared"
-    },
-    {
-      "slug": "ego",
-      "title": "Ego",
-      "img": "https://www.smbc-comics.com/comics/1796428688-20261206.webp",
-      "alt": "Of course I'm not like this but you probably are.",
-      "date": "2026-12-06",
-      "link": "https://www.smbc-comics.com/comic/ego"
     }
   ]
 }
