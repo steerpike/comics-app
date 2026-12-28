@@ -3,8 +3,24 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-27T21:57:20.573Z",
+  "fetchedAt": "2026-12-28T15:50:06.669Z",
   "comics": [
+    {
+      "slug": "lean-in",
+      "title": "Lean In",
+      "img": "https://www.smbc-comics.com/comics/1798459459-20261228.webp",
+      "alt": "I was worried I wouldn't be able to come up with enough tech platitudes, but in the end I had to pick and choose.",
+      "date": "2026-12-28",
+      "link": "https://www.smbc-comics.com/comic/lean-in"
+    },
+    {
+      "slug": "unhappy",
+      "title": "Unhappy",
+      "img": "https://www.smbc-comics.com/comics/1798410294-20261227.webp",
+      "alt": "Late in life he discovers his true passion was playing Solitaire on company time.",
+      "date": "2026-12-27",
+      "link": "https://www.smbc-comics.com/comic/unhappy"
+    },
     {
       "slug": "models",
       "title": "Models",
@@ -148,22 +164,6 @@
       "alt": "My wife didn't think this was funny so I fired gamma rays in every direction.",
       "date": "2026-12-09",
       "link": "https://www.smbc-comics.com/comic/ray"
-    },
-    {
-      "slug": "mantis",
-      "title": "Mantis",
-      "img": "https://www.smbc-comics.com/comics/1796699863-20261208.webp",
-      "alt": "Every time Writing Zach leaves Drawing Zach a non-human creature to draw, they end up hating each other.",
-      "date": "2026-12-08",
-      "link": "https://www.smbc-comics.com/comic/mantis"
-    },
-    {
-      "slug": "shared",
-      "title": "Shared",
-      "img": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
-      "alt": "The weird thing is when you can't tell if the left column is just a VR simulation or not.",
-      "date": "2026-12-07",
-      "link": "https://www.smbc-comics.com/comic/shared"
     }
   ]
 }
