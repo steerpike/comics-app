@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3342,
-  "fetchedAt": "2026-12-29T01:33:41.473Z",
+  "latestNum": 3343,
+  "fetchedAt": "2026-12-29T14:42:06.564Z",
   "comics": [
+    {
+      "num": 3343,
+      "title": "Leap Seconds",
+      "img": "https://imgs.xkcd.com/comics/leap_seconds.png",
+      "alt": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+      "date": "2026-12-28"
+    },
     {
       "num": 3342,
       "title": "Triple Slit Experiment",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/ultimate_movie_series.png",
       "alt": "Sadly, none of the 14 Land Before Time films manage to make the list, although a small but devoted fan contingent argues that The Great Longneck Migration should beat out Guardians of the Galaxy.",
       "date": "2026-11-13"
-    },
-    {
-      "num": 3323,
-      "title": "Meteor Fear",
-      "img": "https://imgs.xkcd.com/comics/meteor_fear.png",
-      "alt": "Don't worry--even though small and potentially deadly meteors hit the ground all the time, statistically you're actually much more likely to die from a rare large one that destroys your whole area!",
-      "date": "2026-11-11"
     }
   ]
 }
