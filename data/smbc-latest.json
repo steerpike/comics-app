@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-29T14:42:07.166Z",
+  "fetchedAt": "2026-12-29T23:13:36.592Z",
   "comics": [
+    {
+      "slug": "words-words-words",
+      "title": "Words Words Words",
+      "img": "https://www.smbc-comics.com/comics/1798517856-20261229.webp",
+      "alt": "I like to read Beyond The Headline.",
+      "date": "2026-12-29",
+      "link": "https://www.smbc-comics.com/comic/words-words-words"
+    },
     {
       "slug": "lean-in",
       "title": "Lean In",
@@ -156,14 +164,6 @@
       "alt": "Later they wrap their arms and feed each other hot pockets.",
       "date": "2026-12-10",
       "link": "https://www.smbc-comics.com/comic/cleo"
-    },
-    {
-      "slug": "ray",
-      "title": "Ray",
-      "img": "https://www.smbc-comics.com/comics/1796699901-20261209.webp",
-      "alt": "My wife didn't think this was funny so I fired gamma rays in every direction.",
-      "date": "2026-12-09",
-      "link": "https://www.smbc-comics.com/comic/ray"
     }
   ]
 }
