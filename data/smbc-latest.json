@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-30T13:49:44.005Z",
+  "fetchedAt": "2026-12-30T23:22:40.382Z",
   "comics": [
+    {
+      "slug": "emotion-5",
+      "title": "Emotion",
+      "img": "https://www.smbc-comics.com/comics/1798600615-20261230.webp",
+      "alt": "Later he outsources all ego to developing world laborers and achieves total oneness.",
+      "date": "2026-12-30",
+      "link": "https://www.smbc-comics.com/comic/emotion-5"
+    },
     {
       "slug": "words-words-words",
       "title": "Words Words Words",
@@ -156,14 +164,6 @@
       "alt": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
       "date": "2026-12-11",
       "link": "https://www.smbc-comics.com/comic/yay"
-    },
-    {
-      "slug": "cleo",
-      "title": "Cleo",
-      "img": "https://www.smbc-comics.com/comics/1796865360-20261210.webp",
-      "alt": "Later they wrap their arms and feed each other hot pockets.",
-      "date": "2026-12-10",
-      "link": "https://www.smbc-comics.com/comic/cleo"
     }
   ]
 }
