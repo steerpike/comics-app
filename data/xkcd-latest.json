@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3343,
-  "fetchedAt": "2026-12-30T23:22:39.924Z",
+  "latestNum": 3344,
+  "fetchedAt": "2026-12-31T14:01:08.457Z",
   "comics": [
+    {
+      "num": 3344,
+      "title": "Full Control",
+      "img": "https://imgs.xkcd.com/comics/full_control.png",
+      "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+      "date": "2026-12-30"
+    },
     {
       "num": 3343,
       "title": "Leap Seconds",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/light_day.png",
       "alt": "After 49 years, NASA is considering shutting down Voyager 1's multiplayer gaming server; the 172800000ms ping has just become too annoying for players.",
       "date": "2026-11-16"
-    },
-    {
-      "num": 3324,
-      "title": "Ultimate Movie Series",
-      "img": "https://imgs.xkcd.com/comics/ultimate_movie_series.png",
-      "alt": "Sadly, none of the 14 Land Before Time films manage to make the list, although a small but devoted fan contingent argues that The Great Longneck Migration should beat out Guardians of the Galaxy.",
-      "date": "2026-11-13"
     }
   ]
 }

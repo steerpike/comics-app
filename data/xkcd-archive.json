@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3342,
-  "latestNum": 3343,
-  "fetchedAt": "2026-12-29T14:42:06.570Z",
+  "total": 3343,
+  "latestNum": 3344,
+  "fetchedAt": "2026-12-31T14:01:08.469Z",
   "comics": [
     {
       "num": 1,
@@ -23397,6 +23397,13 @@
       "img": "https://imgs.xkcd.com/comics/leap_seconds.png",
       "alt": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
       "date": "2026-12-28"
+    },
+    {
+      "num": 3344,
+      "title": "Full Control",
+      "img": "https://imgs.xkcd.com/comics/full_control.png",
+      "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+      "date": "2026-12-30"
     }
   ]
 }
