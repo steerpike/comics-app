@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2026-12-31T14:01:09.048Z",
+  "fetchedAt": "2026-12-31T23:15:13.247Z",
   "comics": [
+    {
+      "slug": "hero",
+      "title": "Hero",
+      "img": "https://www.smbc-comics.com/comics/1798678899-20261231.webp",
+      "alt": "Grant me that it's clever the way he enters by going up then coming right back down.",
+      "date": "2026-12-31",
+      "link": "https://www.smbc-comics.com/comic/hero"
+    },
     {
       "slug": "emotion-5",
       "title": "Emotion",
@@ -156,14 +164,6 @@
       "alt": "Interestingly labor force participation stays at 100%",
       "date": "2026-12-12",
       "link": "https://www.smbc-comics.com/comic/language-7"
-    },
-    {
-      "slug": "yay",
-      "title": "Yay",
-      "img": "https://www.smbc-comics.com/comics/1796927851-20261211.webp",
-      "alt": "In the future, you have to meet the Amazon Man in secret to exchange one-time pads.",
-      "date": "2026-12-11",
-      "link": "https://www.smbc-comics.com/comic/yay"
     }
   ]
 }
