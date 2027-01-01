@@ -1,8 +1,8 @@
 {
   "source": "dinosaur",
-  "total": 126,
-  "highestNum": 4556,
-  "fetchedAt": "2026-12-21T14:32:23.634Z",
+  "total": 127,
+  "highestNum": 4557,
+  "fetchedAt": "2027-01-01T14:40:36.337Z",
   "comics": [
     {
       "num": 4431,
@@ -1011,6 +1011,14 @@
       "alt": "sadly, due to their extinction, we humans will never know for certain which space disasters could've be avoided if there were an unrestrained tyrannosaurus rex and a utahraptor on board",
       "date": "2026-12-18",
       "link": "http://www.qwantz.com/index.php?comic=4556"
+    },
+    {
+      "num": 4557,
+      "title": "new year, new me, EXACT SAME ARTWORK",
+      "img": "http://www.qwantz.com/comics/comic2-5255.png",
+      "alt": "2027 here we gooooooo",
+      "date": "2027-01-01",
+      "link": "http://www.qwantz.com/index.php?comic=4557"
     }
   ]
 }

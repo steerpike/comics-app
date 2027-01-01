@@ -3,8 +3,16 @@
   "name": "Dinosaur Comics",
   "url": "https://www.qwantz.com",
   "attribution": "Dinosaur Comics by Ryan North",
-  "fetchedAt": "2026-12-31T23:15:12.925Z",
+  "fetchedAt": "2027-01-01T14:40:36.336Z",
   "comics": [
+    {
+      "num": 4557,
+      "title": "new year, new me, EXACT SAME ARTWORK",
+      "img": "http://www.qwantz.com/comics/comic2-5255.png",
+      "alt": "2027 here we gooooooo",
+      "date": "2027-01-01",
+      "link": "http://www.qwantz.com/index.php?comic=4557"
+    },
     {
       "num": 4556,
       "title": "unsolicited freelance helpers to the rescue, whether you are aware of it or not!",
@@ -76,14 +84,6 @@
       "alt": "not ",
       "date": "2026-11-30",
       "link": "http://www.qwantz.com/index.php?comic=4548"
-    },
-    {
-      "num": 4547,
-      "title": "Sherlock Holmes and the Case of the Mysterious Prints",
-      "img": "http://www.qwantz.com/comics/comic2-5245.png",
-      "alt": "...Sherlock has short temper and a long memory, Utahraptor.",
-      "date": "2026-11-27",
-      "link": "http://www.qwantz.com/index.php?comic=4547"
     }
   ]
 }
