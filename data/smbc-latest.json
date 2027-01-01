@@ -3,8 +3,16 @@
   "name": "SMBC",
   "url": "https://www.smbc-comics.com",
   "attribution": "Saturday Morning Breakfast Cereal by Zach Weinersmith",
-  "fetchedAt": "2027-01-01T14:40:36.678Z",
+  "fetchedAt": "2027-01-01T23:21:19.545Z",
   "comics": [
+    {
+      "slug": "poem",
+      "title": "Poem",
+      "img": "https://www.smbc-comics.com/comics/1798835185-20270101.webp",
+      "alt": "Someday their grandchildren will enjoy reading the prompts they used for long letters.",
+      "date": "2027-01-01",
+      "link": "https://www.smbc-comics.com/comic/poem"
+    },
     {
       "slug": "hero",
       "title": "Hero",
@@ -156,14 +164,6 @@
       "alt": "Tell me the answer or I'll show you my wetlab!",
       "date": "2026-12-13",
       "link": "https://www.smbc-comics.com/comic/clearing"
-    },
-    {
-      "slug": "language-7",
-      "title": "Language",
-      "img": "https://www.smbc-comics.com/comics/1797040593-20261212.webp",
-      "alt": "Interestingly labor force participation stays at 100%",
-      "date": "2026-12-12",
-      "link": "https://www.smbc-comics.com/comic/language-7"
     }
   ]
 }
