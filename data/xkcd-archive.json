@@ -1,8 +1,8 @@
 {
   "source": "xkcd",
-  "total": 3343,
-  "latestNum": 3344,
-  "fetchedAt": "2026-12-31T14:01:08.469Z",
+  "total": 3344,
+  "latestNum": 3345,
+  "fetchedAt": "2027-01-02T13:13:58.023Z",
   "comics": [
     {
       "num": 1,
@@ -23404,6 +23404,13 @@
       "img": "https://imgs.xkcd.com/comics/full_control.png",
       "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
       "date": "2026-12-30"
+    },
+    {
+      "num": 3345,
+      "title": "Cover",
+      "img": "https://imgs.xkcd.com/comics/cover.png",
+      "alt": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+      "date": "2027-01-01"
     }
   ]
 }

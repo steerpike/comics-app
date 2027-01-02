@@ -2,9 +2,16 @@
   "source": "xkcd",
   "url": "https://xkcd.com",
   "attribution": "xkcd by Randall Munroe, CC BY-NC 2.5",
-  "latestNum": 3344,
-  "fetchedAt": "2027-01-01T23:21:18.884Z",
+  "latestNum": 3345,
+  "fetchedAt": "2027-01-02T13:13:58.015Z",
   "comics": [
+    {
+      "num": 3345,
+      "title": "Cover",
+      "img": "https://imgs.xkcd.com/comics/cover.png",
+      "alt": "You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.",
+      "date": "2027-01-01"
+    },
     {
       "num": 3344,
       "title": "Full Control",
@@ -137,13 +144,6 @@
       "img": "https://imgs.xkcd.com/comics/voyager_crash.png",
       "alt": "[Several months later] Actually, it looks like what it hit a few months ago was just the START of the crystal sphere zone. New data confirms Voyager 1 has now struck the ACTUAL crystal sphere.",
       "date": "2026-11-18"
-    },
-    {
-      "num": 3325,
-      "title": "Light-Day",
-      "img": "https://imgs.xkcd.com/comics/light_day.png",
-      "alt": "After 49 years, NASA is considering shutting down Voyager 1's multiplayer gaming server; the 172800000ms ping has just become too annoying for players.",
-      "date": "2026-11-16"
     }
   ]
 }
